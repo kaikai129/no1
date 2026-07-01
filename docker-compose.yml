@@ -1,0 +1,10 @@
+services:
+  nodejs-argo:
+    build: .
+    container_name: nodejs-argo
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      - PORT=3000
+      # 您可以在这里添加其他环境变量，例如 UUID、ARGO_DOMAIN 等
